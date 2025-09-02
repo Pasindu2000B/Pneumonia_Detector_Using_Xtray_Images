@@ -1,0 +1,13 @@
+# --- Datasets ---
+# Ignore the entire dataset folder.
+chest_xray/
+
+# --- Model Files ---
+# Ignore all saved Keras model files.
+*.keras
+*.h5
+
+# --- Python Virtual Environment ---
+# Ignore the project's virtual environment folder.
+my_project_env/
+
