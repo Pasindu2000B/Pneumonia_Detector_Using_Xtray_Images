@@ -55,10 +55,10 @@ model.compile(
 )
 
 early_stopping_callback = EarlyStopping(
-    monitor='val_loss',      # The metric to monitor
-    patience=3,              # Number of epochs with no improvement after which training will be stopped
-    verbose=1,               # To print messages when training is stopped
-    restore_best_weights=True # Restores model weights from the epoch with the best value of the monitored metric.
+    monitor='val_loss',      
+    patience=3,              
+    verbose=1,              
+    restore_best_weights=True 
 )
 
 

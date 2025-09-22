@@ -12,7 +12,7 @@ test_dataset = tf.keras.utils.image_dataset_from_directory(
     image_size=(224, 224),
     batch_size=32,
     color_mode='grayscale',
-    shuffle=False
+    shuffle=True
 )
 
 
